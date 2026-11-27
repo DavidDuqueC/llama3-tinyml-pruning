@@ -1,0 +1,36 @@
+# === Modelos y pesos (NO subir a GitHub: son de gran tamaño) ===
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Carpetas de pesos / checkpoints generadas por el pipeline
+llama3_2_1b_pruned/
+llama3_2_1b_merged/
+llama3_2_1b_v2_merged/
+llama3_2_1b_lora/
+llama3_2_1b_lora_fase2/
+
+# Dataset procesado (se regenera con prepare_dataset.py)
+alpaca_3k_llama3/
+
+# Dependencia externa: llama.cpp se clona aparte
+llama.cpp/
+
+# Entorno virtual de Python
+venv/
+.venv/
+env/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Caché de modelos de Hugging Face
+.cache/
+
+# Sistema
+.DS_Store
+*.log
